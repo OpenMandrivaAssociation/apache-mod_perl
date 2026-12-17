@@ -40,8 +40,8 @@
 %define mod_name mod_perl
 
 Name:       apache-%{mod_name}
-Version:    2.0.13
-Release:	4
+Version:    2.0.14
+Release:	1
 Summary:    An embedded Perl interpreter for the apache Web server
 Group:      System/Servers
 License:    Apache License
